@@ -1,0 +1,25 @@
+<suite name="TestMu AI Suite" parallel="tests" thread-count="2">
+
+    <!-- Test Run 1 -->
+    <test name="Chrome Windows Test">
+        <parameter name="browser" value="Chrome"/>
+        <parameter name="platform" value="Windows 10"/>
+        <parameter name="version" value="latest"/>
+
+        <classes>
+            <class name="com.lamdatest.tests.PlaywrightAssignmentTest"/>
+        </classes>
+    </test>
+
+    <!-- Test Run 2 -->
+    <test name="Firefox Mac Test">
+        <parameter name="browser" value="pw-firefox"/>
+        <parameter name="platform" value="macOS Monterey"/>
+        <parameter name="version" value="latest"/>
+
+        <classes>
+            <class name="com.lamdatest.tests.PlaywrightAssignmentTest"/>
+        </classes>
+    </test>
+
+</suite>
